@@ -1,30 +1,28 @@
 # To-Do List
 
-A simple command-line To-Do List application built with Python. It allows users to add, view, and delete tasks using a menu-based interface.
+A simple terminal-based to-do list manager with view, add, and delete functionality.
 
-## Features
+## What it does
 
-* View tasks
-* Add tasks
-* Delete tasks
-* Exit the program
+- Shows a menu with four options: View Tasks, Add Task, Delete Task, and Exit
+- **View Tasks** — lists all current tasks with numbers
+- **Add Task** — adds a new task to the list
+- **Delete Task** — shows the current tasks, then removes the one you pick by number
+- Handles invalid input gracefully (like entering letters instead of a task number, or picking a number that doesn't exist)
+- Runs in a loop so you can keep managing your list until you choose to exit
 
-## Requirements
-
-* Python 3
-
-## Run the Program
+## How to run it
 
 ```bash
 python todo.py
 ```
 
-## Purpose
+Follow the menu — enter a number from 1 to 4 to view, add, delete, or exit.
 
-This project was created to practice Python basics, including:
+## What I learned building this
 
-* Functions
-* Lists
-* Loops
-* Conditionals
-* User input
+- Structuring a program with a separate `show_menu()` function and a `main()` function
+- Using `enumerate()` to number list items starting from 1 instead of 0
+- Using `try`/`except` to catch invalid input (like non-numeric values) without crashing the program
+- Validating index ranges before deleting from a list, to avoid errors
+- Using `if __name__ == "__main__":` to control how the script runs
